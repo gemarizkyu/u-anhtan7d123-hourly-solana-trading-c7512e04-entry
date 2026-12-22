@@ -13,7 +13,7 @@ with orders that fill at the next bar open. Each symbol is scored by
 volatility. Market breadth (how many names are up over 12 hours and above
 their 24-hour EMA) sets total exposure between 18% and 92%, a drawdown
 brake cuts exposure further, and the top four positive scores share that
-exposure under the 25% per-name cap. Rebalances run every four bars with
+exposure under the 25% per-name cap. Rebalances run every six bars with
 a 4%-of-equity dead band to limit fees; a 7% trailing stop and a
 momentum-break exit are checked every bar. Fully deterministic: no
 network, no clock, no randomness, paper trading only.

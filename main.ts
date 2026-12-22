@@ -130,7 +130,7 @@ function decide(account: { cash_quote_units: string; positions: Position[]; equi
     });
   }
 
-  const scheduled = batchCount - lastRebalance >= 4;
+  const scheduled = batchCount - lastRebalance >= 6;
   const orders: Order[] = [];
   let orderSeq = 0;
   const nextId = (side: string, symbol: string) => `${side}-${batchCount}-${orderSeq++}-${symbol}`.slice(0, 64);
